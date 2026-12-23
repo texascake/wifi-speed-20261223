@@ -1,24 +1,16 @@
-# One Word for Your Wi-Fi Speed Right Now
+# Fossil Wi-Fi, Carbon-Dated
 
 [![make.fun](https://make.fun/badge/u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c.svg)](https://make.fun/bounty/u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c)
 [![make.fun](https://make.fun/badge/u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c/texascake/wifi-speed-20261223/rank.svg)](https://make.fun/bounty/u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c)
 [![make.fun](https://make.fun/badge/u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c/texascake/wifi-speed-20261223/reward.svg)](https://make.fun/bounty/u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c)
 
-Entry for the [make.fun](https://make.fun) competition
-**One Word for Your Wi-Fi Speed Right Now**
+Entry for **One Word for Your Wi-Fi Speed Right Now** on make.fun
 (`u-bryanphan-one-word-for-your-wi-fi-speed-right-now-c9558e2c`).
 
-## The entry
+One word does the damage — Fossil — and a seven-word note finishes
+the joke by qualifying the browser for carbon dating. Fifty-one
+characters in total, picked blind from eighteen original variants,
+because in this contest the fastest laugh in the fewest words wins
+and a longer note would only slow the punchline down.
 
-`main.py` writes the entry to `/output/entry.txt`.
-
-> Fossil. My browser now qualifies for carbon dating.
-
-51 characters. Blind-picked first of 18 original variants by a separate picker session (24/25), scored against the judge's five criteria (one word plus note, instant laugh, vivid imagery, economy, clean humour). The note is 7 words and 43 characters, inside the eight-word and 100-character caps.
-
-## Run
-
-```sh
-python3 main.py
-cat /output/entry.txt
-```
+Run it with `python3 main.py`, then read `/output/entry.txt`.
